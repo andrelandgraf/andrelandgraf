@@ -73,6 +73,15 @@ const asOf = longDate(site.statsAsOf);
 // Changes every build so browsers never pair new HTML with a stale stylesheet or script.
 const BUILD = Date.now().toString(36);
 
+// The loader's SDK version and options are set on the DSN key in Sentry's project settings.
+const SENTRY_LOADER = "https://js.sentry-cdn.com/020aa2228a95a91776db532a05b75c55.min.js";
+// Only Vercel builds report to Sentry, so local and factory builds stay out of the error feed.
+const sentryEnvironment = process.env.VERCEL_ENV;
+const sentry = sentryEnvironment
+  ? `<script>window.sentryOnLoad = function () { Sentry.init({ environment: ${JSON.stringify(sentryEnvironment)} }); };</script>
+  <script src="${SENTRY_LOADER}" crossorigin="anonymous"></script>`
+  : "";
+
 type Page = {
   path: string;
   title: string;
@@ -112,6 +121,7 @@ function shell(s: Shell) {
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  ${sentry}
   <title>${esc(s.title)}</title>
   <meta name="description" content="${esc(s.description)}">
   <meta name="author" content="${site.name}">
