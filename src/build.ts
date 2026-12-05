@@ -115,7 +115,7 @@ function shell(s: Shell) {
   <title>${esc(s.title)}</title>
   <meta name="description" content="${esc(s.description)}">
   <meta name="author" content="${site.name}">
-  <link rel="canonical" href="${site.url}${prodPath(s.path)}">
+  ${s.path === "/404" ? "" : `<link rel="canonical" href="${site.url}${prodPath(s.path)}">`}
   <link rel="alternate" type="application/rss+xml" title="${site.name}'s blog" href="/blog/rss.xml">
   ${s.head}
   <link rel="preconnect" href="https://fonts.googleapis.com">

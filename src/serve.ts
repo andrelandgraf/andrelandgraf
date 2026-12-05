@@ -22,6 +22,10 @@ function mdPathFor(pagePath: string) {
   return pagePath === "/" ? "/index.md" : `${pagePath}.md`;
 }
 
+async function notFound() {
+  return new Response(Bun.file(join(DIST, "404.html")), { status: 404, headers: { "Content-Type": "text/html; charset=utf-8" } });
+}
+
 async function file(path: string, headers: Record<string, string> = {}) {
   const f = Bun.file(join(DIST, path));
   if (!(await f.exists())) return null;
@@ -55,11 +59,11 @@ Bun.serve({
         const view = await file(`/_md${path.slice(0, -3)}.html`, vary);
         if (view) return view;
       }
-      return (await file(path, vary)) ?? new Response("Not found", { status: 404 });
+      return (await file(path, vary)) ?? notFound();
     }
 
     if (extname(path)) {
-      return (await file(path)) ?? new Response("Not found", { status: 404 });
+      return (await file(path)) ?? notFound();
     }
 
     const md = mdPathFor(path);
@@ -72,7 +76,7 @@ Bun.serve({
       ...vary,
       Link: `<${md}>; rel="alternate"; type="text/markdown"`,
     });
-    return html ?? new Response("Not found", { status: 404 });
+    return html ?? notFound();
   },
 });
 

@@ -125,7 +125,10 @@
     {
       "src": "/.*",
       "status": 404,
-      "dest": "/404.html"
+      "dest": "/404.html",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      }
     }
   ]
 }
