@@ -1,0 +1,258 @@
+[
+ {
+  "id": "2127464056688939126",
+  "date": "2026-11-30",
+  "kind": "tweet",
+  "title": "MCP server maintainers: have an agent brief you on spec work every week",
+  "views": 6845,
+  "url": "https://x.com/andrelandgraf/status/2127464056688939126"
+ },
+ {
+  "id": "2126359924368433492",
+  "date": "2026-11-27",
+  "kind": "tweet",
+  "title": "Agents make optional infrastructure DX mandatory",
+  "views": 2268,
+  "url": "https://x.com/andrelandgraf/status/2126359924368433492"
+ },
+ {
+  "id": "2125708290973999200",
+  "date": "2026-11-25",
+  "kind": "tweet",
+  "title": "Your intuition about MCP from 2025 is probably outdated",
+  "views": 23625,
+  "url": "https://x.com/andrelandgraf/status/2125708290973999200"
+ },
+ {
+  "id": "2123483871010505015",
+  "date": "2026-11-19",
+  "kind": "tweet",
+  "title": "What Neon MCP usage data shows",
+  "views": 3914,
+  "url": "https://x.com/andrelandgraf/status/2123483871010505015"
+ },
+ {
+  "id": "2122766209792004249",
+  "date": "2026-11-17",
+  "kind": "tweet",
+  "title": "The Neon MCP now has double the daily users of our CLI",
+  "views": 3930,
+  "url": "https://x.com/andrelandgraf/status/2122766209792004249"
+ },
+ {
+  "id": "2122404077384745072",
+  "date": "2026-11-16",
+  "kind": "announcement",
+  "title": "add-mcp passed 400k weekly downloads",
+  "views": 3421,
+  "url": "https://x.com/andrelandgraf/status/2122404077384745072"
+ },
+ {
+  "id": "2121381115646935315",
+  "date": "2026-11-13",
+  "kind": "tweet",
+  "title": "What my agents have been building for Neon DX",
+  "views": 3545,
+  "url": "https://x.com/andrelandgraf/status/2121381115646935315"
+ },
+ {
+  "id": "2119130222352273728",
+  "date": "2026-11-07",
+  "kind": "tweet",
+  "title": "My rules, skills and MCP config take up 90k tokens",
+  "views": 4296,
+  "url": "https://x.com/andrelandgraf/status/2119130222352273728"
+ },
+ {
+  "id": "2111141974686540196",
+  "date": "2026-10-16",
+  "kind": "tweet",
+  "title": "Build Personal Agents Hack recap: 250 hackers and $280k in prizes",
+  "views": 2087,
+  "url": "https://x.com/andrelandgraf/status/2111141974686540196"
+ },
+ {
+  "id": "2110764790025216063",
+  "date": "2026-10-15",
+  "kind": "announcement",
+  "title": "Neon Realtime is the launch of the year for me",
+  "views": 6084,
+  "url": "https://x.com/andrelandgraf/status/2110764790025216063"
+ },
+ {
+  "id": "2106159889810862088",
+  "date": "2026-10-02",
+  "kind": "announcement",
+  "title": "Neon Free plan: 100 free projects",
+  "views": 3088,
+  "url": "https://x.com/andrelandgraf/status/2106159889810862088"
+ },
+ {
+  "id": "2105736591125942730",
+  "date": "2026-10-01",
+  "kind": "announcement",
+  "title": "Neon now has Effect bindings",
+  "views": 3809,
+  "url": "https://x.com/andrelandgraf/status/2105736591125942730"
+ },
+ {
+  "id": "2103527088313803178",
+  "date": "2026-09-25",
+  "kind": "announcement",
+  "title": "Coming next to the Neon backend: realtime",
+  "views": 23323,
+  "url": "https://x.com/andrelandgraf/status/2103527088313803178"
+ },
+ {
+  "id": "2102046741449056670",
+  "date": "2026-09-21",
+  "kind": "announcement",
+  "title": "Neon now has cron jobs",
+  "views": 2413,
+  "url": "https://x.com/andrelandgraf/status/2102046741449056670"
+ },
+ {
+  "id": "2100675908994806219",
+  "date": "2026-09-17",
+  "kind": "announcement",
+  "title": "Neon now has object storage, functions, AI Gateway and Better Auth",
+  "views": 2535,
+  "url": "https://x.com/andrelandgraf/status/2100675908994806219"
+ },
+ {
+  "id": "2097425311545897174",
+  "date": "2026-09-08",
+  "kind": "announcement",
+  "title": "64 new Neon MCP tools and @neon/tools, an agent tools SDK",
+  "views": 33767,
+  "url": "https://x.com/andrelandgraf/status/2097425311545897174"
+ },
+ {
+  "id": "2094828328276660424",
+  "date": "2026-09-01",
+  "kind": "announcement",
+  "title": "Upgrade to Postgres 18 with Neon's new upgrade and migration tools",
+  "views": 13348,
+  "url": "https://x.com/andrelandgraf/status/2094828328276660424"
+ },
+ {
+  "id": "2093496335064568285",
+  "date": "2026-08-29",
+  "kind": "tweet",
+  "title": "Neon MCP tool calls grew 40x from April to August",
+  "views": 5777,
+  "url": "https://x.com/andrelandgraf/status/2093496335064568285"
+ },
+ {
+  "id": "2086837700716347494",
+  "date": "2026-08-10",
+  "kind": "tweet",
+  "title": "Don't paste credentials into chat, use env pull",
+  "views": 3126,
+  "url": "https://x.com/andrelandgraf/status/2086837700716347494"
+ },
+ {
+  "id": "2084680482051223655",
+  "date": "2026-08-04",
+  "kind": "tweet",
+  "title": "Infrastructure as code is key to a great agent experience",
+  "views": 2848,
+  "url": "https://x.com/andrelandgraf/status/2084680482051223655"
+ },
+ {
+  "id": "2080331132437246401",
+  "date": "2026-07-23",
+  "kind": "announcement",
+  "title": "neon.ts, our mini infrastructure-as-code runtime for Neon projects",
+  "views": 28339,
+  "url": "https://x.com/andrelandgraf/status/2080331132437246401"
+ },
+ {
+  "id": "2079291087085273344",
+  "date": "2026-07-20",
+  "kind": "announcement",
+  "title": "add-mcp crossed 200k weekly downloads",
+  "views": 11341,
+  "url": "https://x.com/andrelandgraf/status/2079291087085273344"
+ },
+ {
+  "id": "2077461283415413028",
+  "date": "2026-07-15",
+  "kind": "announcement",
+  "title": "Public beta: Neon AI Gateway, Object Storage and Functions",
+  "views": 4545,
+  "url": "https://x.com/andrelandgraf/status/2077461283415413028"
+ },
+ {
+  "id": "2065592478397608144",
+  "date": "2026-06-13",
+  "kind": "announcement",
+  "title": "Introducing Rate My Pricing",
+  "views": 16869,
+  "url": "https://x.com/andrelandgraf/status/2065592478397608144"
+ },
+ {
+  "id": "2061876237279367231",
+  "date": "2026-06-02",
+  "kind": "tweet",
+  "title": "Vibe coding tip: verify every change with agent-browser",
+  "views": 82415,
+  "url": "https://x.com/andrelandgraf/status/2061876237279367231"
+ },
+ {
+  "id": "2055684513985081426",
+  "date": "2026-05-16",
+  "kind": "announcement",
+  "title": "message-layer, a headless Slack for agents and teams",
+  "views": 2991,
+  "url": "https://x.com/andrelandgraf/status/2055684513985081426"
+ },
+ {
+  "id": "2027804281756389771",
+  "date": "2026-02-28",
+  "kind": "tweet",
+  "title": "The vast majority of software was slop long before vibe coding",
+  "views": 107518,
+  "url": "https://x.com/andrelandgraf/status/2027804281756389771"
+ },
+ {
+  "id": "2021316354981364224",
+  "date": "2026-02-10",
+  "kind": "announcement",
+  "title": "Releasing add-mcp",
+  "views": 35421,
+  "url": "https://x.com/andrelandgraf/status/2021316354981364224"
+ },
+ {
+  "id": "2014078343067607257",
+  "date": "2026-01-21",
+  "kind": "announcement",
+  "title": "npx skills add neondatabase/agent-skills",
+  "views": 2046,
+  "url": "https://x.com/andrelandgraf/status/2014078343067607257"
+ },
+ {
+  "id": "2011514066414813681",
+  "date": "2026-01-14",
+  "kind": "announcement",
+  "title": "The new neon.com",
+  "views": 11612,
+  "url": "https://x.com/andrelandgraf/status/2011514066414813681"
+ },
+ {
+  "id": "1987974748597555417",
+  "date": "2025-11-10",
+  "kind": "tweet",
+  "title": "How Fluid compute changes database connections on Vercel",
+  "views": 58283,
+  "url": "https://x.com/andrelandgraf/status/1987974748597555417"
+ },
+ {
+  "id": "1983614337022619700",
+  "date": "2025-10-29",
+  "kind": "announcement",
+  "title": "Our new codegen platform template",
+  "views": 14308,
+  "url": "https://x.com/andrelandgraf/status/1983614337022619700"
+ }
+]

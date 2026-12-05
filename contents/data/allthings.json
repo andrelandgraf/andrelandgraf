@@ -1,0 +1,317 @@
+[
+ {
+  "date": "2026-11-11",
+  "name": "aie",
+  "hood": "East Cut",
+  "url": "https://allthings.dev/aie",
+  "og": "https://allthings.dev/og/aie.png?v=u63aly",
+  "photo": "/img/480/jpeg/1794610808-q80/posts/8b7d7c65-d1fc-4e92-b90f-d612b0b5630c-image-8a927012-b736-4156-bffd-d40ae4a617a6.jpeg",
+  "went": 107
+ },
+ {
+  "date": "2026-09-30",
+  "name": "effect",
+  "hood": "East Cut",
+  "url": "https://allthings.dev/effect",
+  "og": "https://allthings.dev/og/effect.png?v=16o23y6",
+  "photo": "/img/480/jpeg/1791328058-q80/events/772de520-7f52-4496-a8da-678929647d30/928008198d301f018f1ed86c04b62c3f662f6a802a48317197eb97e3a7606d3d.jpg",
+  "went": 181
+ },
+ {
+  "date": "2026-09-15",
+  "name": "agent setups",
+  "hood": "FiDi",
+  "url": "https://allthings.dev/agent-setups",
+  "og": "https://allthings.dev/og/agent-setups.png?v=1lj64ih",
+  "photo": null,
+  "went": 668
+ },
+ {
+  "date": "2026-04-29",
+  "name": "sync",
+  "hood": "East Cut",
+  "url": "https://allthings.dev/sync",
+  "og": "https://allthings.dev/og/sync.png?v=1733zud",
+  "photo": "/img/480/jpeg/1793651748-q80/events/32c02e2f-c741-4ca3-9707-6feeb4594152/cab10303648a790552184c6651f46e202adbe9d1352e65fb15bb836a41b00bae.jpg",
+  "went": 498
+ },
+ {
+  "date": "2026-03-31",
+  "name": "dev setups",
+  "hood": "FiDi",
+  "url": "https://allthings.dev/dev-setups",
+  "og": "https://allthings.dev/og/dev-setups.png?v=1lv71jp",
+  "photo": "/img/480/jpeg/1793651755-q80/events/886959c4-2e50-47ca-ac28-e1c6fe535e91/6ae6a8e88d97b48d06eacebba0e8a086ee5adc8332ace450667d66d9cd94d106.jpg",
+  "went": 656
+ },
+ {
+  "date": "2026-02-24",
+  "name": "devtool ax demos",
+  "hood": "FiDi",
+  "url": "https://allthings.dev/devtool-ax-demos",
+  "og": "https://allthings.dev/og/devtool-ax-demos.png?v=wwi5qz",
+  "photo": "/img/480/jpeg/1791180601-q80/events/96eaa25d-d84d-4e58-904a-f1695e19d7a8/bbd25fc5-a113-4cd3-9cb3-7da716105abc-reencoded.jpg",
+  "went": 458
+ },
+ {
+  "date": "2026-01-20",
+  "name": "expo",
+  "hood": "East Cut",
+  "url": "https://allthings.dev/expo",
+  "og": "https://allthings.dev/og/expo.png?v=1jz57mv",
+  "photo": "/img/480/jpeg/1794445228-q80/events/abec5d91-b86d-4095-8ace-90a85f871c4a/a4b7c9cbff4b36355fa0b65d4af29b855541d61d785b7ed37527c8014f284cae.jpg",
+  "went": 284
+ },
+ {
+  "date": "2025-11-06",
+  "name": "typescript ai afterparty",
+  "hood": "Mission",
+  "url": "https://allthings.dev/typescript-ai-afterparty",
+  "og": "https://allthings.dev/og/typescript-ai-afterparty.png?v=1gni9nq",
+  "photo": null,
+  "went": null
+ },
+ {
+  "date": "2025-11-04",
+  "name": "react native after-party",
+  "hood": "Potrero Hill",
+  "url": "https://allthings.dev/react-native-after-party",
+  "og": "https://allthings.dev/og/react-native-after-party.png?v=p4hpgu",
+  "photo": null,
+  "went": null
+ },
+ {
+  "date": "2025-11-04",
+  "name": "react native",
+  "hood": "Potrero Hill",
+  "url": "https://allthings.dev/react-native",
+  "og": "https://allthings.dev/og/react-native.png?v=u8s41k",
+  "photo": "/img/480/jpeg/1791104441-q80/events/77fadce3-1f12-47ae-96db-2ee441621cac/9ad256fc-5560-42cc-b601-90b9137a9552.jpeg",
+  "went": 271
+ },
+ {
+  "date": "2025-10-21",
+  "name": "ship ai",
+  "hood": "Dogpatch",
+  "url": "https://allthings.dev/ship-ai",
+  "og": "https://allthings.dev/og/ship-ai.png?v=1qhoq96",
+  "photo": "/img/480/jpeg/1791180593-q80/events/02949993-f03e-47ec-931c-5249112a7e71/e3948c7c-2bff-405e-94f3-2517bf5f67bd-reencoded.jpg",
+  "went": 274
+ },
+ {
+  "date": "2025-10-07",
+  "name": "js trivia night",
+  "hood": "Dogpatch",
+  "url": "https://allthings.dev/js-trivia-night",
+  "og": "https://allthings.dev/og/js-trivia-night.png?v=g5t8y2",
+  "photo": "/img/480/jpeg/1791345646-q80/posts/d7c37e90-8791-4793-8343-bee3504d5ce1-image-1c0cf131-8d28-438b-944f-61d288742be9.png",
+  "went": 107
+ },
+ {
+  "date": "2025-09-30",
+  "name": "agents for web dev",
+  "hood": "FiDi",
+  "url": "https://allthings.dev/agents-for-web-dev",
+  "og": "https://allthings.dev/og/agents-for-web-dev.png?v=1tiay0t",
+  "photo": "/img/480/jpeg/1791180585-q80/events/2b33c8d9-dbda-4f4d-b294-576011d1e803/36afe1a3-3c00-4882-8bf1-ab36870dc906-reencoded.jpg",
+  "went": 193
+ },
+ {
+  "date": "2025-09-23",
+  "name": "lightning hackathon",
+  "hood": "FiDi",
+  "url": "https://allthings.dev/lightning-hackathon",
+  "og": "https://allthings.dev/og/lightning-hackathon.png?v=1yr5y8e",
+  "photo": "/img/480/jpeg/1791180576-q80/events/0a92acea-073b-429f-8194-5307b9c0bed7/062fbea5-b561-4d2b-896e-28eccbedf192-reencoded.jpg",
+  "went": 244
+ },
+ {
+  "date": "2025-07-23",
+  "name": "web show & tell",
+  "hood": "Mid-Market",
+  "url": "https://allthings.dev/web-show-and-tell-2025-07",
+  "og": "https://allthings.dev/og/web-show-and-tell-2025-07.png?v=14nm9g8",
+  "photo": "/img/480/jpeg/1791097246-q80/events/cdce1b2f-23e8-4665-bb37-5d0220d4a188/449b5eca-41b5-4c60-84f5-e02bbcc57346.jpeg",
+  "went": 135
+ },
+ {
+  "date": "2025-06-02",
+  "name": "nextdev.fm live",
+  "hood": "Mid-Market",
+  "url": "https://allthings.dev/nextdevfm-live",
+  "og": "https://allthings.dev/og/nextdevfm-live.png?v=sgk0rg",
+  "photo": "/img/480/jpeg/1791104436-q80/events/5f49417a-32f7-4cea-be26-0aa57f6db5c0/60b39ee4-3276-43ec-b27b-9c55e8b38982.jpeg",
+  "went": 123
+ },
+ {
+  "date": "2025-05-28",
+  "name": "web",
+  "hood": "Union Square",
+  "url": "https://allthings.dev/web-2025-05",
+  "og": "https://allthings.dev/og/web-2025-05.png?v=8xmbq6",
+  "photo": "/img/480/jpeg/1791097236-q80/events/2025-05-28-all-things-web-at-vapi/cb9b00c6-6583-4cd7-9437-b35ae01ec469.jpeg",
+  "went": 424
+ },
+ {
+  "date": "2025-05-13",
+  "name": "web show & tell",
+  "hood": "Mid-Market",
+  "url": "https://allthings.dev/web-show-and-tell",
+  "og": "https://allthings.dev/og/web-show-and-tell.png?v=1xjkko7",
+  "photo": "/img/480/jpeg/1791097239-q80/events/2025-05-13-all-things-web-show-and-tell/635adbfb-198b-4b73-bb03-4d6a08e57877.jpeg",
+  "went": 195
+ },
+ {
+  "date": "2025-04-26",
+  "name": "future of web hackathon",
+  "hood": "FiDi",
+  "url": "https://allthings.dev/future-of-web-hackathon",
+  "og": "https://allthings.dev/og/future-of-web-hackathon.png?v=1jt977o",
+  "photo": "/img/480/jpeg/1791093634-q80/events/2025-04-26-hackathon-at-sentry/8cc0c072-da34-4226-a45f-acdd3a2460a7.jpeg",
+  "went": 390
+ },
+ {
+  "date": "2025-04-03",
+  "name": "ai",
+  "hood": "FiDi",
+  "url": "https://allthings.dev/ai",
+  "og": "https://allthings.dev/og/ai.png?v=oxk7xv",
+  "photo": "/img/480/jpeg/1793651742-q80/events/177359e8-51a7-4b13-9859-cec7083a90cf/9292426c7f76eed61f0212bc35a3120901854b492acb4faab259666963ce5e95.jpg",
+  "went": 431
+ },
+ {
+  "date": "2025-03-19",
+  "name": "web",
+  "hood": "Potrero Hill",
+  "url": "https://allthings.dev/web-2025-03",
+  "og": "https://allthings.dev/og/web-2025-03.png?v=18n93s7",
+  "photo": "/img/480/jpeg/1791090046-q80/events/2025-03-19-all-things-web-at-convex/519b7fed-0d6d-42e8-9653-630578b6ef0b.jpeg",
+  "went": 173
+ },
+ {
+  "date": "2025-03-12",
+  "name": "web hack evening",
+  "hood": "Mission",
+  "url": "https://allthings.dev/web-hack-evening",
+  "og": "https://allthings.dev/og/web-hack-evening.png?v=1bcd9hn",
+  "photo": "/img/480/jpeg/1791090043-q80/events/2025-03-12-all-things-web-hack-evening/1399f2e8-5726-4430-820c-de60337e4e62.jpeg",
+  "went": 40
+ },
+ {
+  "date": "2025-02-25",
+  "name": "web",
+  "hood": "FiDi",
+  "url": "https://allthings.dev/web-2025-02",
+  "og": "https://allthings.dev/og/web-2025-02.png?v=fmy574",
+  "photo": "/img/480/jpeg/1791090038-q80/events/2025-02-25-all-things-web-at-sentry/ebb70222-a7d9-474e-af5b-f6b974c97848.jpeg",
+  "went": 208
+ },
+ {
+  "date": "2025-01-28",
+  "name": "web",
+  "hood": "FiDi",
+  "url": "https://allthings.dev/web-2025-01",
+  "og": "https://allthings.dev/og/web-2025-01.png?v=1ol91tg",
+  "photo": "/img/480/jpeg/1791090036-q80/events/2025-01-28-all-things-web-at-sanity/a44a661a-9252-423c-95b3-20393c77580c.jpg",
+  "went": 146
+ },
+ {
+  "date": "2024-12-03",
+  "name": "web",
+  "hood": "Potrero Hill",
+  "url": "https://allthings.dev/web-2024-12",
+  "og": "https://allthings.dev/og/web-2024-12.png?v=vdzg1z",
+  "photo": "/img/480/jpeg/1791180603-q80/events/2024-12-03-all-things-web-at-convex/f46edab7-f88d-496e-9847-e1af30f973fa-reencoded.jpg",
+  "went": 156
+ },
+ {
+  "date": "2024-11-12",
+  "name": "web",
+  "hood": "East Cut",
+  "url": "https://allthings.dev/web-2024-11",
+  "og": "https://allthings.dev/og/web-2024-11.png?v=1kmyj4v",
+  "photo": "/img/480/jpeg/1791086441-q80/events/2024-11-12-all-things-web-at-vercel/ec41bec6-a07e-474b-9ff6-419c1f768e42.png",
+  "went": 98
+ },
+ {
+  "date": "2024-11-04",
+  "name": "web",
+  "hood": "SoMa",
+  "url": "https://allthings.dev/web",
+  "og": "https://allthings.dev/og/web.png?v=132n66e",
+  "photo": "/img/480/jpeg/1791086441-q80/events/2024-11-04/1ecb53a8-176b-4cc3-a1db-6c1633e72e5e.png",
+  "went": null
+ },
+ {
+  "date": "2024-10-23",
+  "name": "pre next.js conf meetup",
+  "hood": "FiDi",
+  "url": "https://allthings.dev/pre-nextjs-conf-meetup",
+  "og": "https://allthings.dev/og/pre-nextjs-conf-meetup.png?v=1s0twqb",
+  "photo": "/img/480/jpeg/1791086439-q80/events/2024-10-23-pre-nextjs-conf-meetup-at-mux/998c16bd-d75e-49ba-8ed0-7fc08c36c1c6.png",
+  "went": 205
+ },
+ {
+  "date": "2024-10-05",
+  "name": "open source hackathon",
+  "hood": "FiDi",
+  "url": "https://allthings.dev/open-source-hackathon",
+  "og": "https://allthings.dev/og/open-source-hackathon.png?v=q5302s",
+  "photo": "/img/480/jpeg/1791082836-q80/events/2024-10-05-hackathon-at-sentry/19887469-165f-4ce3-8ac9-43f6924fa07a.png",
+  "went": 167
+ },
+ {
+  "date": "2024-09-24",
+  "name": "react bay area",
+  "hood": "Mission Bay",
+  "url": "https://allthings.dev/react-bay-area-2024-09",
+  "og": "https://allthings.dev/og/react-bay-area-2024-09.png?v=1j823xp",
+  "photo": "/img/480/jpeg/1791079246-q80/events/2024-09-24-react-bay-area-at-cisco-meraki/3979691c-05de-4742-86a2-11258df9a431.png",
+  "went": 97
+ },
+ {
+  "date": "2024-08-27",
+  "name": "react bay area",
+  "hood": "FiDi",
+  "url": "https://allthings.dev/react-bay-area-2024-08",
+  "og": "https://allthings.dev/og/react-bay-area-2024-08.png?v=1j5nycs",
+  "photo": "/img/480/jpeg/1791079242-q80/events/2024-08-27-react-bay-area-at-mux/880a0018-166a-4c3b-907b-3df35ef6c17a.png",
+  "went": null
+ },
+ {
+  "date": "2024-08-13",
+  "name": "remix bay area",
+  "hood": "SoMa",
+  "url": "https://allthings.dev/remix-bay-area-2024-08",
+  "og": "https://allthings.dev/og/remix-bay-area-2024-08.png?v=dlwkmr",
+  "photo": "/img/480/jpeg/1791079241-q80/events/2024-08-13-remix-bay-area-at-little-skillet/f8114b58-6f32-4acd-aacd-5fdd616cc093.png",
+  "went": null
+ },
+ {
+  "date": "2024-07-30",
+  "name": "react bay area",
+  "hood": "FiDi",
+  "url": "https://allthings.dev/react-bay-area",
+  "og": "https://allthings.dev/og/react-bay-area.png?v=1heve26",
+  "photo": null,
+  "went": null
+ },
+ {
+  "date": "2024-05-14",
+  "name": "remix bay area",
+  "hood": "Union Square",
+  "url": "https://allthings.dev/remix-bay-area-2024-05",
+  "og": "https://allthings.dev/og/remix-bay-area-2024-05.png?v=16421rg",
+  "photo": "/img/480/jpeg/1791079239-q80/events/2024-05-14-remix-bay-area-at-solv/1e4896d1-ff85-4e94-ab87-c85c56e1b1bc.png",
+  "went": null
+ },
+ {
+  "date": "2024-03-26",
+  "name": "remix bay area",
+  "hood": "Union Square",
+  "url": "https://allthings.dev/remix-bay-area",
+  "og": "https://allthings.dev/og/remix-bay-area.png?v=1mi6o5l",
+  "photo": "/img/480/jpeg/1791079235-q80/events/2024-03-26-remix-bay-area-at-solv/c8b25743-d845-4e73-86d9-3a4c49d30c9e.png",
+  "went": null
+ }
+]

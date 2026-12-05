@@ -1,0 +1,134 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "bun install --frozen-lockfile",
+  "buildCommand": "bun run build",
+  "outputDirectory": "dist",
+  "images": {
+    "sizes": [
+      640,
+      1200
+    ],
+    "formats": [
+      "image/avif",
+      "image/webp"
+    ],
+    "minimumCacheTTL": 2592000,
+    "localPatterns": [
+      {
+        "pathname": "/**"
+      }
+    ]
+  },
+  "routes": [
+    {
+      "src": "^/(.+)/$",
+      "status": 308,
+      "headers": {
+        "Location": "/$1"
+      }
+    },
+    {
+      "src": "^/blog/rss$",
+      "status": 308,
+      "headers": {
+        "Location": "/blog/rss.xml"
+      }
+    },
+    {
+      "src": "^/(.+)\\.md$",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": ".*text/html.*"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*(Chrome|CriOS|Firefox|FxiOS|Safari|Edg)/.*"
+        }
+      ],
+      "missing": [
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "(?i).*(bot|crawl|spider|slurp|headless|curl|wget|python|node-fetch|undici|axios|go-http|java/|okhttp|gpt|openai|oai-|claude|anthropic|perplexity|cohere|bytespider|facebookexternalhit).*"
+        }
+      ],
+      "dest": "/_md/$1.html",
+      "headers": {
+        "Vary": "Accept, User-Agent",
+        "X-Robots-Tag": "noindex"
+      }
+    },
+    {
+      "src": "^/(.+)\\.md$",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "Vary": "Accept, User-Agent"
+      },
+      "continue": true
+    },
+    {
+      "src": "^/$",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "dest": "/index.md",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "Vary": "Accept"
+      }
+    },
+    {
+      "src": "^/((?!_md/|_vercel/|img/)[^.]+)$",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
+      "dest": "/$1.md",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "Vary": "Accept"
+      }
+    },
+    {
+      "src": "^/$",
+      "headers": {
+        "Vary": "Accept",
+        "Link": "</index.md>; rel=\"alternate\"; type=\"text/markdown\""
+      },
+      "continue": true
+    },
+    {
+      "src": "^/((?!_md/|_vercel/|img/)[^.]+)$",
+      "headers": {
+        "Vary": "Accept",
+        "Link": "</$1.md>; rel=\"alternate\"; type=\"text/markdown\""
+      },
+      "continue": true
+    },
+    {
+      "handle": "filesystem"
+    },
+    {
+      "handle": "error"
+    },
+    {
+      "src": "/.*",
+      "status": 404,
+      "dest": "/404.html",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8"
+      }
+    }
+  ]
+}
