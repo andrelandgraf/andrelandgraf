@@ -1,0 +1,103 @@
+{
+ "public": [
+  {
+   "date": "2026-11-12",
+   "name": "AI Engineer CODE Summit Official After Party",
+   "city": "San Francisco",
+   "url": "https://luma.com/after-summit"
+  },
+  {
+   "date": "2026-10-04",
+   "name": "Build Personal Agents Hack",
+   "city": null,
+   "url": "https://luma.com/build-agents"
+  },
+  {
+   "date": "2026-09-22",
+   "name": "Neon @ London Pub",
+   "city": "London",
+   "url": "https://luma.com/neoncom-0ce4"
+  },
+  {
+   "date": "2026-08-26",
+   "name": "AI Infra Kebab",
+   "city": "San Francisco",
+   "url": "https://luma.com/kebab"
+  },
+  {
+   "date": "2026-04-30",
+   "name": "Stripe Sessions Happy Hour",
+   "city": "San Francisco",
+   "url": "https://luma.com/yxkys279"
+  },
+  {
+   "date": "2026-04-20",
+   "name": "AI Engineer Happy Hour",
+   "city": "Miami",
+   "url": "https://luma.com/wk6lwtll"
+  },
+  {
+   "date": "2025-11-06",
+   "name": "TypeScript AI: The official conference after-party",
+   "city": "San Francisco",
+   "url": "https://luma.com/typescript-ai-party"
+  },
+  {
+   "date": "2025-09-18",
+   "name": "Agentic Happy Hour",
+   "city": "San Francisco",
+   "url": "https://luma.com/i3rlm3ij"
+  },
+  {
+   "date": "2025-08-27",
+   "name": "SaaS Summit",
+   "city": "San Francisco",
+   "url": "https://luma.com/8m51ifgu"
+  },
+  {
+   "date": "2025-06-18",
+   "name": "Agents for the Web - AI founder event",
+   "city": "San Francisco",
+   "url": "https://luma.com/phtmrrz1"
+  },
+  {
+   "date": "2025-06-04",
+   "name": "reAgent - the event for agent builders",
+   "city": "San Francisco",
+   "url": "https://luma.com/reagent"
+  },
+  {
+   "date": "2025-05-19",
+   "name": "DevConnect Dinner with Neon & Microsoft",
+   "city": "Seattle",
+   "url": "https://luma.com/5s5xda69"
+  },
+  {
+   "date": "2025-05-05",
+   "name": "type: invoice.paid | Stripe Sessions Pre-Meetup",
+   "city": "San Francisco",
+   "url": "https://luma.com/atkul21b"
+  },
+  {
+   "date": "2025-05-01",
+   "name": "Menlo - Neon poker + MCP party",
+   "city": "San Francisco",
+   "url": "https://luma.com/3y1tapoy"
+  },
+  {
+   "date": "2025-04-01",
+   "name": "Global AI Bootcamp @GitHub Office",
+   "city": "San Francisco",
+   "url": "https://luma.com/kns83lgs"
+  },
+  {
+   "date": "2025-02-18",
+   "name": "AI Agent Dev Tools @ Microsoft Reactor",
+   "city": "New York",
+   "url": "https://luma.com/7wn1tmc0"
+  }
+ ],
+ "privateCount": 16,
+ "privateDinnerCount": 13,
+ "firstDinner": "2025-03-18"
+}

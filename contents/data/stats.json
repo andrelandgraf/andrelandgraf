@@ -1,0 +1,12 @@
+{
+ "asOf": "2026-12-04",
+ "npm": {
+  "add-mcp": 525596,
+  "openimg": 13989
+ },
+ "github": {
+  "andrelandgraf/fullstackrecipes": 22,
+  "andrelandgraf/react-datalist-input": 27,
+  "andrelandgraf/react-ssml-dom": 13
+ }
+}

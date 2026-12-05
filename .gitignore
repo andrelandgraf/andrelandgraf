@@ -13,8 +13,8 @@ node_modules
 # Sentry Config File
 .sentryclirc
 
-# Volume folder
-/data
 
 # better-env (generated)
 .env.preview
+/dist
+.env*

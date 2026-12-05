@@ -1,2 +1,15 @@
-[Bay Area Meetups](https://allthingsweb.dev) | [Blog](https://www.andre-landgraf.dev/blog) |
-[Book](https://a.co/d/bw1rQU1) | [Talks](https://www.youtube.com/watch?v=PhAWtMQWgSs&list=PLdOXo8FX5YBRDh5uSYOsDIIXJaBtvVm51&index=2) | [Twitter](https://x.com/andrelandgraf) | [Bluesky](https://bsky.app/profile/andrelandgraf.com) | [LinkedIn](https://www.linkedin.com/in/andre-landgraf/)
+# andrelandgraf.dev
+
+My personal site: what I build, write, and talk about. [Blog](https://andrelandgraf.dev/blog) · [Projects](https://andrelandgraf.dev/projects) · [Talks](https://andrelandgraf.dev/talks) · [Events](https://andrelandgraf.dev/events) · [Log](https://andrelandgraf.dev/log) · [X](https://x.com/andrelandgraf) · [Bluesky](https://bsky.app/profile/andrelandgraf.com) · [LinkedIn](https://www.linkedin.com/in/andre-landgraf/)
+
+Every page also exists as Markdown for agents:
+
+```bash
+curl https://andrelandgraf.dev/llms.txt
+curl https://andrelandgraf.dev/blog.md
+curl -H 'Accept: text/markdown' https://andrelandgraf.dev/talks
+```
+
+Opening a `.md` URL in a browser shows the same Markdown as a page.
+
+See [CONTRIBUTING.md](./CONTRIBUTING.md) to work on the site.
