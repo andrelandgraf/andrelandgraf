@@ -7,7 +7,7 @@ import {
   site,
   projectGroups,
   buildLog,
-  featuredPostSlugs,
+  featuredPostSlug,
   logKinds,
   hostedEvents,
   talks,
@@ -27,6 +27,8 @@ const DIST = join(ROOT, "dist");
 
 const posts = await loadPosts();
 const log = buildLog(posts);
+const featuredPost = posts.find((p) => p.slug === featuredPostSlug);
+if (!featuredPost) throw new Error(`Featured post ${featuredPostSlug} is not in contents/articles`);
 
 const nav = [
   { label: "Blog", href: "/blog" },
@@ -78,6 +80,7 @@ type Page = {
   current?: string;
   body: string;
   article?: { date: string; tags: string[] };
+  image?: string;
   scripts?: string[];
   inLlmsPages?: boolean;
 };
@@ -152,6 +155,8 @@ function layout(page: Page) {
     `<meta property="og:description" content="${esc(page.description)}">`,
     `<meta property="og:url" content="${canonical}">`,
     `<meta property="og:type" content="${page.article ? "article" : "website"}">`,
+    `<meta property="og:image" content="${esc(page.image ?? `${site.url}${site.portrait}`)}">`,
+    `<meta name="twitter:card" content="${page.image ? "summary_large_image" : "summary"}">`,
     ...(page.article
       ? [
           `<meta property="article:published_time" content="${page.article.date}">`,
@@ -249,7 +254,7 @@ function writingCard(w: WritingItem) {
   return `<li class="card">
   ${tile(w.image, "", w.title)}
   <p class="card-meta"><time datetime="${w.date}">${w.date}</time> · ${esc(w.source)}</p>
-  <a class="card-title" href="${w.href}" data-md-prefix=" · ">${inline(w.title)}</a>
+  <a class="card-title" href="${esc(w.href)}" data-md-prefix=" · ">${inline(w.title)}</a>
 </li>`;
 }
 
@@ -275,7 +280,7 @@ type Evening = (typeof allthingsEvenings)[number];
 function eveningRow(e: Evening) {
   return `<li>
   <time datetime="${e.date}">${e.date}</time>
-  <a class="entry" href="${e.url}" data-md-prefix=" · ">at/${esc(e.name)}</a>
+  <a class="entry" href="${esc(e.url)}" data-md-prefix=" · ">at/${esc(e.name)}</a>
   <span class="kind" data-md-prefix=" (" data-md-suffix=")">${esc(e.hood)}${e.went ? ` · ${e.went.toLocaleString("en-US")} RSVPs` : ""}</span>
 </li>`;
 }
@@ -285,7 +290,7 @@ type NeonEvent = (typeof neonLuma.public)[number];
 function neonEventRow(e: NeonEvent) {
   return `<li>
   <time datetime="${e.date}">${e.date}</time>
-  <a class="entry" href="${e.url}" data-md-prefix=" · ">${esc(e.name)}</a>
+  <a class="entry" href="${esc(e.url)}" data-md-prefix=" · ">${esc(e.name)}</a>
   <span class="kind" data-md-prefix=" (" data-md-suffix=")">${esc(e.city ?? "")}</span>
 </li>`;
 }
@@ -316,7 +321,7 @@ function workCard(p: Project) {
 function logRow(e: LogEntry) {
   return `<li data-kind="${e.kind}">
   <time datetime="${e.date}">${e.date}</time>
-  <a class="entry" href="${e.href}" data-md-prefix=" · ">${inline(e.title)}</a>
+  <a class="entry" href="${esc(e.href)}" data-md-prefix=" · ">${inline(e.title)}</a>
   <span class="kind" data-md-prefix=" (" data-md-suffix=")">${logKinds[e.kind]}${e.views ? ` · ${compact(e.views)} views` : ""}</span>
 </li>`;
 }
@@ -394,7 +399,7 @@ function logItem(title: string): WritingItem {
 }
 
 const featuredWriting: WritingItem[] = [
-  ...posts.filter((p) => p.slug === featuredPostSlugs[0]).map((p) => ({ title: p.title, href: postHref(p), date: p.date, source: "Blog post" })),
+  { title: featuredPost.title, href: postHref(featuredPost), date: featuredPost.date, source: "Blog post" },
   logItem("Is MCP good yet?"),
   logItem("The Neon Terraform provider is now official"),
 ];
@@ -599,6 +604,7 @@ posts.forEach((post, i) => {
     description: post.description,
     current: "/blog/",
     article: { date: post.date, tags: post.categories },
+    image: post.image,
     body: `
 <article class="post">
   <header>
@@ -670,6 +676,17 @@ for (const page of pages) {
   write(mdPath(page.path), markdown);
   write(join("_md", `${mdPath(page.path).slice(0, -3)}.html`), markdownView(page, markdown));
 }
+write(
+  "404.html",
+  shell({
+    path: "/404",
+    title: `Not found · ${site.name}`,
+    description: "This page does not exist.",
+    head: `<meta name="robots" content="noindex">`,
+    main: `<section class="page-head"><h1>Not found</h1><p class="lede">This page doesn't exist. Try the <a href="/blog">blog</a>, the <a href="/talks">talks</a>, or the <a href="/">home page</a>.</p></section>`,
+    scripts: [],
+  }),
+);
 write("blog/rss.xml", rss());
 write("llms.txt", llmsTxt());
 write(

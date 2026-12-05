@@ -164,8 +164,8 @@ export type LogEntry = {
 };
 
 
-// Post bodies come from contents/articles; these get a cover card on the home page.
-export const featuredPostSlugs = ["2026-05-20_two-types-of-agents", "2025-07-09_sensible-use-of-mcp-today"];
+// The post that gets a cover card on the home page.
+export const featuredPostSlug = "2026-05-20_two-types-of-agents";
 
 export type Photo = { src: string; date: string };
 

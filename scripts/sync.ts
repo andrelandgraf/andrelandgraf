@@ -28,11 +28,7 @@ function readJson<T>(file: string): T {
 let changed = false;
 function writeJson(file: string, value: unknown) {
   const next = `${JSON.stringify(value, null, 1)}\n`;
-  let previous = "";
-  try {
-    previous = readFileSync(join(DATA, file), "utf8");
-  } catch {}
-  if (previous.trimEnd() === next.trimEnd()) return;
+  if (readFileSync(join(DATA, file), "utf8").trimEnd() === next.trimEnd()) return;
   writeFileSync(join(DATA, file), next);
   changed = true;
   console.log(`sync: updated ${file}`);
@@ -53,6 +49,18 @@ function decode(text: string) {
     .replace(/&quot;/g, '"')
     .replace(/&#39;|&#x27;/g, "'")
     .trim();
+}
+
+function httpsUrl(value: string, source: string) {
+  const url = new URL(value);
+  if (url.protocol !== "https:") throw new Error(`${source}: ${value} is not an https URL`);
+  return url.href;
+}
+
+function metric(metrics: Record<string, number | undefined>, name: string, id: string) {
+  const value = metrics[name];
+  if (typeof value !== "number") throw new Error(`X post ${id} has no ${name}; the API response changed`);
+  return value;
 }
 
 function pacificDate(iso: string) {
@@ -85,7 +93,7 @@ async function syncNeonPosts() {
     .map((item) => ({
       date: pacificDate(new Date(tag(item, "pubDate")).toISOString()),
       title: tag(item, "title"),
-      href: tag(item, "link"),
+      href: httpsUrl(tag(item, "link"), "neon.com/blog/rss.xml"),
       authors: `${tag(item, "dc:creator")} ${tag(item, "author")}`.trim(),
     }))
     .sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title));
@@ -137,7 +145,7 @@ async function syncLuma() {
       .map((e) => {
         const name = e.name.replace(/ \| \$[\d.]+k Prize Pool$/, "");
         const city = e.geo_address_json?.city ?? e.geo_address_json?.city_state ?? (/london/i.test(name) ? "London" : null);
-        return { date: pacificDate(e.start_at), name, city, url: e.url };
+        return { date: pacificDate(e.start_at), name, city, url: httpsUrl(e.url, "Luma") };
       })
       .sort((a, b) => b.date.localeCompare(a.date) || a.name.localeCompare(b.name)),
     privateCount: events.length - visible.length,
@@ -158,7 +166,7 @@ async function syncX() {
     const params = new URLSearchParams({ max_results: "100", exclude: "replies,retweets", "tweet.fields": "created_at,public_metrics,entities,note_tweet" });
     if (next) params.set("pagination_token", next);
     const page = (await (await get(`https://api.x.com/2/users/${user.id}/tweets?${params}`, auth)).json()) as {
-      data?: { id: string; created_at: string; text: string; note_tweet?: { text: string }; public_metrics: Record<string, number>; entities?: { urls?: { expanded_url?: string }[] } }[];
+      data?: { id: string; created_at: string; text: string; note_tweet?: { text: string }; public_metrics: Record<string, number | undefined>; entities?: { urls?: { expanded_url?: string }[] } }[];
       meta?: { next_token?: string };
     };
     for (const t of page.data ?? []) {
@@ -167,12 +175,12 @@ async function syncX() {
         id: t.id,
         date: pacificDate(t.created_at),
         text: t.note_tweet?.text ?? t.text,
-        views: m.impression_count ?? 0,
-        likes: m.like_count,
-        reposts: m.retweet_count,
-        quotes: m.quote_count,
-        replies: m.reply_count,
-        bookmarks: m.bookmark_count ?? 0,
+        views: metric(m, "impression_count", t.id),
+        likes: metric(m, "like_count", t.id),
+        reposts: metric(m, "retweet_count", t.id),
+        quotes: metric(m, "quote_count", t.id),
+        replies: metric(m, "reply_count", t.id),
+        bookmarks: metric(m, "bookmark_count", t.id),
         urls: (t.entities?.urls ?? []).map((u) => u.expanded_url),
       });
     }

@@ -92,7 +92,7 @@ function frontmatter(document, origin) {
 }
 
 function escapeHtml(text) {
-  return text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  return text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 }
 
 function sameOriginPath(url, origin) {
@@ -106,7 +106,9 @@ function renderInline(text, origin) {
     .replace(
       /\[([^\]]+)\]\(([^)\s]+)\)/g,
       (_, label, url) =>
-        `<span class="p">[</span>${label}<span class="p">](</span><a class="u" href="${sameOriginPath(url, origin)}">${url}</a><span class="p">)</span>`,
+        /^(https?:\/\/|\/)/.test(url)
+          ? `<span class="p">[</span>${label}<span class="p">](</span><a class="u" href="${sameOriginPath(url, origin)}">${url}</a><span class="p">)</span>`
+          : `<span class="p">[</span>${label}<span class="p">](</span>${url}<span class="p">)</span>`,
     );
 }
 

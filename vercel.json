@@ -5,19 +5,49 @@
   "buildCommand": "bun run build",
   "outputDirectory": "dist",
   "images": {
-    "sizes": [640, 1200],
-    "formats": ["image/avif", "image/webp"],
+    "sizes": [
+      640,
+      1200
+    ],
+    "formats": [
+      "image/avif",
+      "image/webp"
+    ],
     "minimumCacheTTL": 2592000,
-    "localPatterns": [{ "pathname": "/**" }]
+    "localPatterns": [
+      {
+        "pathname": "/**"
+      }
+    ]
   },
   "routes": [
-    { "src": "^/(.+)/$", "status": 308, "headers": { "Location": "/$1" } },
-    { "src": "^/blog/rss$", "status": 308, "headers": { "Location": "/blog/rss.xml" } },
+    {
+      "src": "^/(.+)/$",
+      "status": 308,
+      "headers": {
+        "Location": "/$1"
+      }
+    },
+    {
+      "src": "^/blog/rss$",
+      "status": 308,
+      "headers": {
+        "Location": "/blog/rss.xml"
+      }
+    },
     {
       "src": "^/(.+)\\.md$",
       "has": [
-        { "type": "header", "key": "accept", "value": ".*text/html.*" },
-        { "type": "header", "key": "user-agent", "value": ".*(Chrome|CriOS|Firefox|FxiOS|Safari|Edg)/.*" }
+        {
+          "type": "header",
+          "key": "accept",
+          "value": ".*text/html.*"
+        },
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": ".*(Chrome|CriOS|Firefox|FxiOS|Safari|Edg)/.*"
+        }
       ],
       "missing": [
         {
@@ -27,35 +57,75 @@
         }
       ],
       "dest": "/_md/$1.html",
-      "headers": { "Vary": "Accept, User-Agent", "X-Robots-Tag": "noindex" }
+      "headers": {
+        "Vary": "Accept, User-Agent",
+        "X-Robots-Tag": "noindex"
+      }
     },
     {
       "src": "^/(.+)\\.md$",
-      "headers": { "Content-Type": "text/markdown; charset=utf-8", "Vary": "Accept, User-Agent" },
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "Vary": "Accept, User-Agent"
+      },
       "continue": true
     },
     {
       "src": "^/$",
-      "has": [{ "type": "header", "key": "accept", "value": ".*text/markdown.*" }],
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
       "dest": "/index.md",
-      "headers": { "Content-Type": "text/markdown; charset=utf-8", "Vary": "Accept" }
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "Vary": "Accept"
+      }
     },
     {
       "src": "^/((?!_md/|_vercel/|img/)[^.]+)$",
-      "has": [{ "type": "header", "key": "accept", "value": ".*text/markdown.*" }],
+      "has": [
+        {
+          "type": "header",
+          "key": "accept",
+          "value": ".*text/markdown.*"
+        }
+      ],
       "dest": "/$1.md",
-      "headers": { "Content-Type": "text/markdown; charset=utf-8", "Vary": "Accept" }
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "Vary": "Accept"
+      }
     },
     {
       "src": "^/$",
-      "headers": { "Vary": "Accept", "Link": "</index.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+      "headers": {
+        "Vary": "Accept",
+        "Link": "</index.md>; rel=\"alternate\"; type=\"text/markdown\""
+      },
       "continue": true
     },
     {
       "src": "^/((?!_md/|_vercel/|img/)[^.]+)$",
-      "headers": { "Vary": "Accept", "Link": "</$1.md>; rel=\"alternate\"; type=\"text/markdown\"" },
+      "headers": {
+        "Vary": "Accept",
+        "Link": "</$1.md>; rel=\"alternate\"; type=\"text/markdown\""
+      },
       "continue": true
     },
-    { "handle": "filesystem" }
+    {
+      "handle": "filesystem"
+    },
+    {
+      "handle": "error"
+    },
+    {
+      "src": "/.*",
+      "status": 404,
+      "dest": "/404.html"
+    }
   ]
 }

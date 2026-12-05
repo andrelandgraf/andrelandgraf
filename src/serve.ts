@@ -3,26 +3,9 @@ import { join, normalize, extname } from "node:path";
 const DIST = join(import.meta.dirname, "..", "dist");
 const PORT = Number(process.env.PORT ?? 4710);
 
-function quality(accept: string, type: string) {
-  let best = 0;
-  for (const part of accept.split(",")) {
-    const [range, ...params] = part.trim().split(";").map((s) => s.trim());
-    const q = Number(params.find((p) => p.startsWith("q="))?.slice(2) ?? 1);
-    const [major] = type.split("/");
-    if (range === type || range === `${major}/*` || range === "*/*") {
-      // An exact match outranks a wildcard regardless of order.
-      const weight = range === type ? q + 0.001 : q;
-      best = Math.max(best, weight);
-    }
-  }
-  return best;
-}
-
-// Markdown only when the client names it; `*/*` and `text/*` keep getting HTML.
+// Same rule as vercel.json: any request that names text/markdown gets Markdown.
 function wantsMarkdown(accept: string | null) {
-  if (!accept || !/(^|,)\s*text\/markdown\s*(;|,|$)/.test(accept)) return false;
-  const md = quality(accept, "text/markdown");
-  return md > 0 && md >= quality(accept, "text/html");
+  return Boolean(accept?.includes("text/markdown"));
 }
 
 const BROWSER = /\b(Chrome|CriOS|Firefox|FxiOS|Safari|Edg)\//;
@@ -58,12 +41,12 @@ Bun.serve({
       return Response.redirect(`${url.origin}${path.slice(0, -1)}${url.search}`, 308);
     }
 
-    if (path.startsWith("/_md/")) return new Response("Not found", { status: 404 });
-
     // Production serves post images through Vercel's optimizer; locally, hand back the original file.
     if (path === "/_vercel/image") {
       const original = url.searchParams.get("url");
-      return original ? Response.redirect(`${url.origin}${original}`, 302) : new Response("Bad request", { status: 400 });
+      return original?.startsWith("/") && !original.startsWith("//")
+        ? Response.redirect(`${url.origin}${original}`, 302)
+        : new Response("Bad request", { status: 400 });
     }
 
     if (extname(path) === ".md") {

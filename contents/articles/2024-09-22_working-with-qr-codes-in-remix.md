@@ -3,7 +3,7 @@ date: 2024-09-22
 title: Working with QR codes in Remix
 description: Learn how to easily generate QR codes in your Remix app to share URLs and other information with your users.
 categories: [Remix.run]
-imageUrl: https://andrelandgraf.dev/blog/2024-09-22_working-with-qr-codes-in-remix.png?qr
+imageUrl: https://andrelandgraf.dev/2024-09-22_working-with-qr-codes-in-remix/qr-code.png
 imageAltText: QR code to this very blog post.
 ---
 
@@ -49,11 +49,10 @@ export async function loader({ request }: LoaderFunctionArgs) {
 ```
 
 In this example, we use the `qrcode` package's `toBuffer` method to generate the QR code image from the `data` query
-parameter and set the width of the QR code to 1200 pixels. Then, we return the QR code as a PNG image. Try it out by
-visiting
-[https://andrelandgraf.dev/qr.png?data=https://andrelandgraf.dev](https://andrelandgraf.dev/qr.png?data=https://andrelandgraf.dev).
-You should see a QR code image that contains the URL `https://andrelandgraf.dev`. You can replace the `data` parameter
-with any URL or other data. The Cache-Control header caches each QR code for 24 hours, reducing the need to regenerate
+parameter and set the width of the QR code to 1200 pixels. Then, we return the QR code as a PNG image. Visiting `/qr.png?data=https://andrelandgraf.dev`
+returns a QR code image that contains the URL `https://andrelandgraf.dev`. You can replace the `data` parameter with
+any URL or other data. (I retired the live demo when I rebuilt this site in December 2026, but the code above is all
+you need to run it yourself.) The Cache-Control header caches each QR code for 24 hours, reducing the need to regenerate
 it on every request.
 
 Generating a QR code image on the server is useful when you want to integrate the QR code into your server-side rendered
@@ -66,7 +65,7 @@ Then, you can render the SVG to a PNG with resvg-js.
 
 ### Example
 
-![Preview image for this blog post with QR code](/img?src=%2Fblog%2F2024-09-22_working-with-qr-codes-in-remix.png%3Fqr&w=800&h=800&gen=true)
+![QR code linking to this blog post](/2024-09-22_working-with-qr-codes-in-remix/qr-code.png)
 
 Note that generating the QR code image on the server does require server resources. This is usually fine, especially
 when utilizing caching. However, if I were to create a QR code generator website, I would generate the QR code image on
@@ -181,8 +180,8 @@ This code does the following:
 - Ensure the canvas is resized correctly when the screen dimensions change, using `aspect-square` to maintain the aspect
   ratio.
 
-You can view this code in action at [https://andrelandgraf.dev/demos/qr](https://andrelandgraf.dev/demos/qr). Try
-entering a URL or any other data and click the "Generate QR Code" button to generate the QR code image.
+This page used to run live at `/demos/qr`, where you could enter a URL or any other data and click the "Generate QR
+Code" button to generate the QR code image. I retired it with the 2026 site redesign; the code above still works as is.
 
 ## Conclusion
 
