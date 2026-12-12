@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-07",
+  "title": "Build your first software factory on Neon",
+  "href": "https://neon.com/blog/build-your-first-software-factory",
+  "authors": "Andre Landgraf"
+ },
+ {
   "date": "2026-11-19",
   "title": "The Neon Terraform provider is now official",
   "href": "https://neon.com/blog/official-neon-terraform-provider",
