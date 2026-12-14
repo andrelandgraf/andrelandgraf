@@ -99,7 +99,7 @@ export const projectGroups: ProjectGroup[] = [
       {
         name: "rate-my-pricing",
         description: "Like Lighthouse, but it scores how confusing your pricing page is.",
-        href: "https://github.com/andrelandgraf/rate-my-pricing",
+        href: "https://github.com/neon-solutions/rate-my-pricing",
         image: "/img/rate-my-pricing.jpg",
       },
       {
