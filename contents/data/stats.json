@@ -1,11 +1,11 @@
 {
- "asOf": "2026-12-19",
+ "asOf": "2026-12-20",
  "npm": {
-  "add-mcp": 586826,
-  "openimg": 18208
+  "add-mcp": 579313,
+  "openimg": 19092
  },
  "github": {
-  "andrelandgraf/fullstackrecipes": 22,
+  "andrelandgraf/fullstackrecipes": 23,
   "andrelandgraf/react-datalist-input": 27,
   "andrelandgraf/react-ssml-dom": 13
  }
